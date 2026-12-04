@@ -12,15 +12,13 @@ namespace Moonshot
         /// Number of tokens served from cache
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("cached_tokens")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required int CachedTokens { get; set; }
+        public int? CachedTokens { get; set; }
 
         /// <summary>
         /// Number of tokens written to the cache by this request. Billed according to the TTL at write time; see prompt_cache_options
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("cache_write_tokens")]
-        [global::System.Text.Json.Serialization.JsonRequired]
-        public required int CacheWriteTokens { get; set; }
+        public int? CacheWriteTokens { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -41,8 +39,8 @@ namespace Moonshot
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public ChatCompletionResponseUsagePromptTokensDetails(
-            int cachedTokens,
-            int cacheWriteTokens)
+            int? cachedTokens,
+            int? cacheWriteTokens)
         {
             this.CachedTokens = cachedTokens;
             this.CacheWriteTokens = cacheWriteTokens;
