@@ -18,6 +18,43 @@ namespace Moonshot
         ///
         /// </summary>
 #if NET6_0_OR_GREATER
+        public global::Moonshot.KimiK32FlashChatRequest? KimiK32Flash { get; init; }
+#else
+        public global::Moonshot.KimiK32FlashChatRequest? KimiK32Flash { get; }
+#endif
+
+        /// <summary>
+        ///
+        /// </summary>
+#if NET6_0_OR_GREATER
+        [global::System.Diagnostics.CodeAnalysis.MemberNotNullWhen(true, nameof(KimiK32Flash))]
+#endif
+        public bool IsKimiK32Flash => KimiK32Flash != null;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public bool TryPickKimiK32Flash(
+#if NET6_0_OR_GREATER
+            [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
+#endif
+            out global::Moonshot.KimiK32FlashChatRequest? value)
+        {
+            value = KimiK32Flash;
+            return IsKimiK32Flash;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.KimiK32FlashChatRequest PickKimiK32Flash() => KimiK32Flash is { } value
+            ? value
+            : throw new global::System.InvalidOperationException($"Expected union variant 'KimiK32Flash' but the value was {ToString()}.");
+
+        /// <summary>
+        ///
+        /// </summary>
+#if NET6_0_OR_GREATER
         public global::Moonshot.KimiK31ProChatRequest? KimiK31Pro { get; init; }
 #else
         public global::Moonshot.KimiK31ProChatRequest? KimiK31Pro { get; }
@@ -164,6 +201,29 @@ namespace Moonshot
         /// <summary>
         ///
         /// </summary>
+        public static implicit operator CreateChatCompletionsRequest(global::Moonshot.KimiK32FlashChatRequest value) => new CreateChatCompletionsRequest((global::Moonshot.KimiK32FlashChatRequest?)value);
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static implicit operator global::Moonshot.KimiK32FlashChatRequest?(CreateChatCompletionsRequest @this) => @this.KimiK32Flash;
+
+        /// <summary>
+        ///
+        /// </summary>
+        public CreateChatCompletionsRequest(global::Moonshot.KimiK32FlashChatRequest? value)
+        {
+            KimiK32Flash = value;
+        }
+
+        /// <summary>
+        ///
+        /// </summary>
+        public static CreateChatCompletionsRequest FromKimiK32Flash(global::Moonshot.KimiK32FlashChatRequest? value) => new CreateChatCompletionsRequest(value);
+
+        /// <summary>
+        ///
+        /// </summary>
         public static implicit operator CreateChatCompletionsRequest(global::Moonshot.KimiK31ProChatRequest value) => new CreateChatCompletionsRequest((global::Moonshot.KimiK31ProChatRequest?)value);
 
         /// <summary>
@@ -258,6 +318,7 @@ namespace Moonshot
         /// </summary>
         public CreateChatCompletionsRequest(
             global::Moonshot.CreateChatCompletionsRequestDiscriminatorModel? model,
+            global::Moonshot.KimiK32FlashChatRequest? kimiK32Flash,
             global::Moonshot.KimiK31ProChatRequest? kimiK31Pro,
             global::Moonshot.KimiK3ChatRequest? kimiK3,
             global::Moonshot.KimiK27CodeChatRequest? kimiK27Code,
@@ -266,6 +327,7 @@ namespace Moonshot
         {
             Model = model;
 
+            KimiK32Flash = kimiK32Flash;
             KimiK31Pro = kimiK31Pro;
             KimiK3 = kimiK3;
             KimiK27Code = kimiK27Code;
@@ -279,13 +341,15 @@ namespace Moonshot
             KimiK26 as object ??
             KimiK27Code as object ??
             KimiK3 as object ??
-            KimiK31Pro as object
+            KimiK31Pro as object ??
+            KimiK32Flash as object
             ;
 
         /// <summary>
         ///
         /// </summary>
         public override string? ToString() =>
+            KimiK32Flash?.ToString() ??
             KimiK31Pro?.ToString() ??
             KimiK3?.ToString() ??
             KimiK27Code?.ToString() ??
@@ -297,13 +361,14 @@ namespace Moonshot
         /// </summary>
         public bool Validate()
         {
-            return IsKimiK31Pro && !IsKimiK3 && !IsKimiK27Code && !IsKimiK26 || !IsKimiK31Pro && IsKimiK3 && !IsKimiK27Code && !IsKimiK26 || !IsKimiK31Pro && !IsKimiK3 && IsKimiK27Code && !IsKimiK26 || !IsKimiK31Pro && !IsKimiK3 && !IsKimiK27Code && IsKimiK26;
+            return IsKimiK32Flash && !IsKimiK31Pro && !IsKimiK3 && !IsKimiK27Code && !IsKimiK26 || !IsKimiK32Flash && IsKimiK31Pro && !IsKimiK3 && !IsKimiK27Code && !IsKimiK26 || !IsKimiK32Flash && !IsKimiK31Pro && IsKimiK3 && !IsKimiK27Code && !IsKimiK26 || !IsKimiK32Flash && !IsKimiK31Pro && !IsKimiK3 && IsKimiK27Code && !IsKimiK26 || !IsKimiK32Flash && !IsKimiK31Pro && !IsKimiK3 && !IsKimiK27Code && IsKimiK26;
         }
 
         /// <summary>
         ///
         /// </summary>
         public TResult? Match<TResult>(
+            global::System.Func<global::Moonshot.KimiK32FlashChatRequest?, TResult>? kimiK32Flash = null,
             global::System.Func<global::Moonshot.KimiK31ProChatRequest?, TResult>? kimiK31Pro = null,
             global::System.Func<global::Moonshot.KimiK3ChatRequest?, TResult>? kimiK3 = null,
             global::System.Func<global::Moonshot.KimiK27CodeChatRequest?, TResult>? kimiK27Code = null,
@@ -315,21 +380,25 @@ namespace Moonshot
                 Validate();
             }
 
-            if (KimiK31Pro is { } __value0 && kimiK31Pro != null)
+            if (KimiK32Flash is { } __value0 && kimiK32Flash != null)
             {
-                return kimiK31Pro(__value0);
+                return kimiK32Flash(__value0);
             }
-            else if (KimiK3 is { } __value1 && kimiK3 != null)
+            else if (KimiK31Pro is { } __value1 && kimiK31Pro != null)
             {
-                return kimiK3(__value1);
+                return kimiK31Pro(__value1);
             }
-            else if (KimiK27Code is { } __value2 && kimiK27Code != null)
+            else if (KimiK3 is { } __value2 && kimiK3 != null)
             {
-                return kimiK27Code(__value2);
+                return kimiK3(__value2);
             }
-            else if (KimiK26 is { } __value3 && kimiK26 != null)
+            else if (KimiK27Code is { } __value3 && kimiK27Code != null)
             {
-                return kimiK26(__value3);
+                return kimiK27Code(__value3);
+            }
+            else if (KimiK26 is { } __value4 && kimiK26 != null)
+            {
+                return kimiK26(__value4);
             }
 
             return default(TResult);
@@ -339,6 +408,8 @@ namespace Moonshot
         ///
         /// </summary>
         public void Match(
+            global::System.Action<global::Moonshot.KimiK32FlashChatRequest?>? kimiK32Flash = null,
+
             global::System.Action<global::Moonshot.KimiK31ProChatRequest?>? kimiK31Pro = null,
 
             global::System.Action<global::Moonshot.KimiK3ChatRequest?>? kimiK3 = null,
@@ -353,21 +424,25 @@ namespace Moonshot
                 Validate();
             }
 
-            if (KimiK31Pro is { } __value0)
+            if (KimiK32Flash is { } __value0)
             {
-                kimiK31Pro?.Invoke(__value0);
+                kimiK32Flash?.Invoke(__value0);
             }
-            else if (KimiK3 is { } __value1)
+            else if (KimiK31Pro is { } __value1)
             {
-                kimiK3?.Invoke(__value1);
+                kimiK31Pro?.Invoke(__value1);
             }
-            else if (KimiK27Code is { } __value2)
+            else if (KimiK3 is { } __value2)
             {
-                kimiK27Code?.Invoke(__value2);
+                kimiK3?.Invoke(__value2);
             }
-            else if (KimiK26 is { } __value3)
+            else if (KimiK27Code is { } __value3)
             {
-                kimiK26?.Invoke(__value3);
+                kimiK27Code?.Invoke(__value3);
+            }
+            else if (KimiK26 is { } __value4)
+            {
+                kimiK26?.Invoke(__value4);
             }
         }
 
@@ -375,6 +450,7 @@ namespace Moonshot
         ///
         /// </summary>
         public void Switch(
+            global::System.Action<global::Moonshot.KimiK32FlashChatRequest?>? kimiK32Flash = null,
             global::System.Action<global::Moonshot.KimiK31ProChatRequest?>? kimiK31Pro = null,
             global::System.Action<global::Moonshot.KimiK3ChatRequest?>? kimiK3 = null,
             global::System.Action<global::Moonshot.KimiK27CodeChatRequest?>? kimiK27Code = null,
@@ -386,21 +462,25 @@ namespace Moonshot
                 Validate();
             }
 
-            if (KimiK31Pro is { } __value0)
+            if (KimiK32Flash is { } __value0)
             {
-                kimiK31Pro?.Invoke(__value0);
+                kimiK32Flash?.Invoke(__value0);
             }
-            else if (KimiK3 is { } __value1)
+            else if (KimiK31Pro is { } __value1)
             {
-                kimiK3?.Invoke(__value1);
+                kimiK31Pro?.Invoke(__value1);
             }
-            else if (KimiK27Code is { } __value2)
+            else if (KimiK3 is { } __value2)
             {
-                kimiK27Code?.Invoke(__value2);
+                kimiK3?.Invoke(__value2);
             }
-            else if (KimiK26 is { } __value3)
+            else if (KimiK27Code is { } __value3)
             {
-                kimiK26?.Invoke(__value3);
+                kimiK27Code?.Invoke(__value3);
+            }
+            else if (KimiK26 is { } __value4)
+            {
+                kimiK26?.Invoke(__value4);
             }
         }
 
@@ -411,6 +491,8 @@ namespace Moonshot
         {
             var fields = new object?[]
             {
+                KimiK32Flash,
+                typeof(global::Moonshot.KimiK32FlashChatRequest),
                 KimiK31Pro,
                 typeof(global::Moonshot.KimiK31ProChatRequest),
                 KimiK3,
@@ -435,6 +517,7 @@ namespace Moonshot
         public bool Equals(CreateChatCompletionsRequest other)
         {
             return
+                global::System.Collections.Generic.EqualityComparer<global::Moonshot.KimiK32FlashChatRequest?>.Default.Equals(KimiK32Flash, other.KimiK32Flash) &&
                 global::System.Collections.Generic.EqualityComparer<global::Moonshot.KimiK31ProChatRequest?>.Default.Equals(KimiK31Pro, other.KimiK31Pro) &&
                 global::System.Collections.Generic.EqualityComparer<global::Moonshot.KimiK3ChatRequest?>.Default.Equals(KimiK3, other.KimiK3) &&
                 global::System.Collections.Generic.EqualityComparer<global::Moonshot.KimiK27CodeChatRequest?>.Default.Equals(KimiK27Code, other.KimiK27Code) &&

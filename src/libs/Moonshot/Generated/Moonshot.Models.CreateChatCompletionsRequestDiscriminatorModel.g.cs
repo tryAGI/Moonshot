@@ -32,6 +32,10 @@ namespace Moonshot
         ///
         /// </summary>
         KimiK31ProHighspeed,
+        /// <summary>
+        ///
+        /// </summary>
+        KimiK32Flash,
     }
 
     /// <summary>
@@ -52,6 +56,7 @@ namespace Moonshot
                 CreateChatCompletionsRequestDiscriminatorModel.KimiK3 => "kimi-k3",
                 CreateChatCompletionsRequestDiscriminatorModel.KimiK31Pro => "kimi-k3.1-pro",
                 CreateChatCompletionsRequestDiscriminatorModel.KimiK31ProHighspeed => "kimi-k3.1-pro-highspeed",
+                CreateChatCompletionsRequestDiscriminatorModel.KimiK32Flash => "kimi-k3.2-flash",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -68,6 +73,7 @@ namespace Moonshot
                 "kimi-k3" => CreateChatCompletionsRequestDiscriminatorModel.KimiK3,
                 "kimi-k3.1-pro" => CreateChatCompletionsRequestDiscriminatorModel.KimiK31Pro,
                 "kimi-k3.1-pro-highspeed" => CreateChatCompletionsRequestDiscriminatorModel.KimiK31ProHighspeed,
+                "kimi-k3.2-flash" => CreateChatCompletionsRequestDiscriminatorModel.KimiK32Flash,
                 _ => null,
             };
         }

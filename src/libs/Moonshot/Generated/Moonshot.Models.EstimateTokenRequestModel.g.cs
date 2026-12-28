@@ -5,7 +5,7 @@ namespace Moonshot
 {
     /// <summary>
     /// Model ID<br/>
-    /// Default Value: kimi-k3.1-pro
+    /// Default Value: kimi-k3.2-flash
     /// </summary>
     public enum EstimateTokenRequestModel
     {
@@ -33,6 +33,10 @@ namespace Moonshot
         ///
         /// </summary>
         KimiK31ProHighspeed,
+        /// <summary>
+        ///
+        /// </summary>
+        KimiK32Flash,
     }
 
     /// <summary>
@@ -53,6 +57,7 @@ namespace Moonshot
                 EstimateTokenRequestModel.KimiK3 => "kimi-k3",
                 EstimateTokenRequestModel.KimiK31Pro => "kimi-k3.1-pro",
                 EstimateTokenRequestModel.KimiK31ProHighspeed => "kimi-k3.1-pro-highspeed",
+                EstimateTokenRequestModel.KimiK32Flash => "kimi-k3.2-flash",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
         }
@@ -69,6 +74,7 @@ namespace Moonshot
                 "kimi-k3" => EstimateTokenRequestModel.KimiK3,
                 "kimi-k3.1-pro" => EstimateTokenRequestModel.KimiK31Pro,
                 "kimi-k3.1-pro-highspeed" => EstimateTokenRequestModel.KimiK31ProHighspeed,
+                "kimi-k3.2-flash" => EstimateTokenRequestModel.KimiK32Flash,
                 _ => null,
             };
         }

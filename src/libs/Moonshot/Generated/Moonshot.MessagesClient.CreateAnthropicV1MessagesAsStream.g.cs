@@ -28,12 +28,12 @@ namespace Moonshot
         partial void PrepareCreateAnthropicV1MessagesAsStreamArguments(
             global::System.Net.Http.HttpClient httpClient,
             ref string? xMshRequestNonce,
-            global::Moonshot.MessagesRequest request);
+            global::Moonshot.CreateAnthropicV1MessagesRequest request);
         partial void PrepareCreateAnthropicV1MessagesAsStreamRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
             string? xMshRequestNonce,
-            global::Moonshot.MessagesRequest request);
+            global::Moonshot.CreateAnthropicV1MessagesRequest request);
         partial void ProcessCreateAnthropicV1MessagesAsStreamResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -51,27 +51,11 @@ namespace Moonshot
         /// <exception cref="global::Moonshot.ApiException"></exception>
         public async global::System.Collections.Generic.IAsyncEnumerable<global::Moonshot.MessagesStreamEvent> CreateAnthropicV1MessagesAsStreamAsync(
 
-            global::Moonshot.MessagesRequest request,
+            global::Moonshot.CreateAnthropicV1MessagesRequest request,
             string? xMshRequestNonce = default,
             global::Moonshot.AutoSDKRequestOptions? requestOptions = default,
             [global::System.Runtime.CompilerServices.EnumeratorCancellation] global::System.Threading.CancellationToken cancellationToken = default)
         {
-            request = request ?? throw new global::System.ArgumentNullException(nameof(request));
-
-            request = new global::Moonshot.MessagesRequest
-            {
-                Model = request.Model,
-                Messages = request.Messages,
-                MaxTokens = request.MaxTokens,
-                System = request.System,
-                Stream = true,
-                StopSequences = request.StopSequences,
-                Tools = request.Tools,
-                ToolChoice = request.ToolChoice,
-                Metadata = request.Metadata,
-                CacheControl = request.CacheControl,
-                OutputConfig = request.OutputConfig,
-            };
             PrepareArguments(
                 client: HttpClient);
             PrepareCreateAnthropicV1MessagesAsStreamArguments(
@@ -97,7 +81,7 @@ namespace Moonshot
             var __maxAttempts = global::Moonshot.AutoSDKRequestOptionsSupport.GetMaxAttempts(
                 clientOptions: Options,
                 requestOptions: requestOptions,
-                supportsRetry: false);
+                supportsRetry: true);
 
             global::System.Net.Http.HttpRequestMessage __CreateHttpRequest()
             {
@@ -548,66 +532,16 @@ namespace Moonshot
         /// <param name="xMshRequestNonce">
         /// Example: 7d929748-0ae6-41c2-ab5d-a186498ad721
         /// </param>
-        /// <param name="model">
-        /// ID of the model to use. This endpoint currently supports `kimi-k3.1-pro`, `kimi-k3.1-pro-highspeed`, and `kimi-k3`.<br/>
-        /// Default Value: kimi-k3.1-pro
-        /// </param>
-        /// <param name="messages">
-        /// The conversation messages. If the last message is from the assistant, the model continues from that content (Partial Mode).
-        /// </param>
-        /// <param name="maxTokens">
-        /// Maximum number of tokens to generate, required. If the limit is reached before the model finishes, `stop_reason` is `max_tokens`.
-        /// </param>
-        /// <param name="system">
-        /// System prompt, either a string or an array of text blocks
-        /// </param>
-        /// <param name="stopSequences">
-        /// Stop sequences. Generation stops on an exact match; the matched sequence itself is not output. Up to 5 entries, each at most 32 bytes.
-        /// </param>
-        /// <param name="tools">
-        /// List of tools the model may call
-        /// </param>
-        /// <param name="toolChoice">
-        /// Controls whether the model calls tools. `auto` (default): the model decides; `any`: force a call to any tool; `none`: do not call tools.
-        /// </param>
-        /// <param name="metadata"></param>
-        /// <param name="cacheControl">
-        /// Context cache write options. Only effective when passed at the top level; cache_control markers inside the messages array are ignored. When omitted, cache reads and writes use the 5m TTL by default
-        /// </param>
-        /// <param name="outputConfig">
-        /// Output configuration: reasoning effort and structured output
-        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::System.InvalidOperationException"></exception>
         public async global::System.Collections.Generic.IAsyncEnumerable<global::Moonshot.MessagesStreamEvent> CreateAnthropicV1MessagesAsStreamAsync(
-            global::System.Collections.Generic.IList<global::Moonshot.MessagesMessageParam> messages,
-            int maxTokens,
             string? xMshRequestNonce = default,
-            global::Moonshot.MessagesRequestModel model = global::Moonshot.MessagesRequestModel.KimiK31Pro,
-            global::Moonshot.OneOf<string, global::System.Collections.Generic.IList<global::Moonshot.MessagesTextBlockParam>>? system = default,
-            global::System.Collections.Generic.IList<string>? stopSequences = default,
-            global::System.Collections.Generic.IList<global::Moonshot.MessagesTool>? tools = default,
-            global::Moonshot.MessagesToolChoice? toolChoice = default,
-            global::Moonshot.MessagesRequestMetadata? metadata = default,
-            global::Moonshot.MessagesRequestCacheControl? cacheControl = default,
-            global::Moonshot.MessagesRequestOutputConfig? outputConfig = default,
             global::Moonshot.AutoSDKRequestOptions? requestOptions = default,
             [global::System.Runtime.CompilerServices.EnumeratorCancellation] global::System.Threading.CancellationToken cancellationToken = default)
         {
-            var __request = new global::Moonshot.MessagesRequest
+            var __request = new global::Moonshot.CreateAnthropicV1MessagesRequest
             {
-                Model = model,
-                Messages = messages,
-                MaxTokens = maxTokens,
-                System = system,
-                Stream = true,
-                StopSequences = stopSequences,
-                Tools = tools,
-                ToolChoice = toolChoice,
-                Metadata = metadata,
-                CacheControl = cacheControl,
-                OutputConfig = outputConfig,
             };
 
             var __enumerable = CreateAnthropicV1MessagesAsStreamAsync(

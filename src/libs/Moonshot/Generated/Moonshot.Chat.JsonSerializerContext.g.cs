@@ -79,13 +79,18 @@ namespace Moonshot
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestBase), TypeInfoPropertyName = "KimiK3ChatRequestBase2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestBaseVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Moonshot.KimiK3Message>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestBaseVariant2ReasoningEffort), TypeInfoPropertyName = "KimiK3ChatRequestBaseVariant2ReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashChatRequest), TypeInfoPropertyName = "KimiK32FlashChatRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashChatRequestVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashChatRequestVariant2Model), TypeInfoPropertyName = "KimiK32FlashChatRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashChatRequestVariant2ReasoningEffort), TypeInfoPropertyName = "KimiK32FlashChatRequestVariant2ReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProChatRequest), TypeInfoPropertyName = "KimiK31ProChatRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProChatRequestVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProChatRequestVariant2Model), TypeInfoPropertyName = "KimiK31ProChatRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProChatRequestVariant2ReasoningEffort), TypeInfoPropertyName = "KimiK31ProChatRequestVariant2ReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequest), TypeInfoPropertyName = "KimiK3ChatRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestVariant2Model), TypeInfoPropertyName = "KimiK3ChatRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestVariant2ReasoningEffort), TypeInfoPropertyName = "KimiK3ChatRequestVariant2ReasoningEffort2")]
     #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK26ChatRequest), TypeInfoPropertyName = "KimiK26ChatRequest2")]
     #pragma warning restore CS0618
@@ -181,11 +186,15 @@ namespace Moonshot
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.ChatRequestBaseToolChoiceEnum?), TypeInfoPropertyName = "NullableChatRequestBaseToolChoiceEnum2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.ChatRequestBaseToolChoiceEnumType?), TypeInfoPropertyName = "NullableChatRequestBaseToolChoiceEnumType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestBase?), TypeInfoPropertyName = "NullableKimiK3ChatRequestBase2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestBaseVariant2ReasoningEffort?), TypeInfoPropertyName = "NullableKimiK3ChatRequestBaseVariant2ReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashChatRequest?), TypeInfoPropertyName = "NullableKimiK32FlashChatRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashChatRequestVariant2Model?), TypeInfoPropertyName = "NullableKimiK32FlashChatRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashChatRequestVariant2ReasoningEffort?), TypeInfoPropertyName = "NullableKimiK32FlashChatRequestVariant2ReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProChatRequest?), TypeInfoPropertyName = "NullableKimiK31ProChatRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProChatRequestVariant2Model?), TypeInfoPropertyName = "NullableKimiK31ProChatRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProChatRequestVariant2ReasoningEffort?), TypeInfoPropertyName = "NullableKimiK31ProChatRequestVariant2ReasoningEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequest?), TypeInfoPropertyName = "NullableKimiK3ChatRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestVariant2Model?), TypeInfoPropertyName = "NullableKimiK3ChatRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3ChatRequestVariant2ReasoningEffort?), TypeInfoPropertyName = "NullableKimiK3ChatRequestVariant2ReasoningEffort2")]
     #pragma warning disable CS0618 // This registration names a deprecated API model.
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK26ChatRequest?), TypeInfoPropertyName = "NullableKimiK26ChatRequest2")]
     #pragma warning restore CS0618
@@ -279,6 +288,7 @@ namespace Moonshot
         {
             options.Converters.Add(new global::Moonshot.JsonConverters.KimiK3MessageJsonConverter());
             options.Converters.Add(new global::Moonshot.JsonConverters.KimiK3ChatRequestBaseJsonConverter());
+            options.Converters.Add(new global::Moonshot.JsonConverters.KimiK32FlashChatRequestJsonConverter());
             options.Converters.Add(new global::Moonshot.JsonConverters.KimiK31ProChatRequestJsonConverter());
             options.Converters.Add(new global::Moonshot.JsonConverters.KimiK3ChatRequestJsonConverter());
             options.Converters.Add(new global::Moonshot.JsonConverters.KimiK26ChatRequestJsonConverter());
@@ -388,17 +398,29 @@ namespace Moonshot
 
                     || typeToConvert == typeof(global::Moonshot.ChatRequestBaseToolChoiceEnumType?)
 
-                    || typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestBaseVariant2ReasoningEffort)
+                    || typeToConvert == typeof(global::Moonshot.KimiK32FlashChatRequestVariant2Model)
 
-                    || typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestBaseVariant2ReasoningEffort?)
+                    || typeToConvert == typeof(global::Moonshot.KimiK32FlashChatRequestVariant2Model?)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK32FlashChatRequestVariant2ReasoningEffort)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK32FlashChatRequestVariant2ReasoningEffort?)
 
                     || typeToConvert == typeof(global::Moonshot.KimiK31ProChatRequestVariant2Model)
 
                     || typeToConvert == typeof(global::Moonshot.KimiK31ProChatRequestVariant2Model?)
 
+                    || typeToConvert == typeof(global::Moonshot.KimiK31ProChatRequestVariant2ReasoningEffort)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK31ProChatRequestVariant2ReasoningEffort?)
+
                     || typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestVariant2Model)
 
                     || typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestVariant2Model?)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestVariant2ReasoningEffort)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestVariant2ReasoningEffort?)
 
                     || typeToConvert == typeof(global::Moonshot.KimiK26ChatRequestVariant2Model)
 
@@ -633,14 +655,24 @@ namespace Moonshot
                     return new global::Moonshot.JsonConverters.ChatRequestBaseToolChoiceEnumTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestBaseVariant2ReasoningEffort))
+                if (typeToConvert == typeof(global::Moonshot.KimiK32FlashChatRequestVariant2Model))
                 {
-                    return new global::Moonshot.JsonConverters.KimiK3ChatRequestBaseVariant2ReasoningEffortJsonConverter();
+                    return new global::Moonshot.JsonConverters.KimiK32FlashChatRequestVariant2ModelJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestBaseVariant2ReasoningEffort?))
+                if (typeToConvert == typeof(global::Moonshot.KimiK32FlashChatRequestVariant2Model?))
                 {
-                    return new global::Moonshot.JsonConverters.KimiK3ChatRequestBaseVariant2ReasoningEffortNullableJsonConverter();
+                    return new global::Moonshot.JsonConverters.KimiK32FlashChatRequestVariant2ModelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK32FlashChatRequestVariant2ReasoningEffort))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK32FlashChatRequestVariant2ReasoningEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK32FlashChatRequestVariant2ReasoningEffort?))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK32FlashChatRequestVariant2ReasoningEffortNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Moonshot.KimiK31ProChatRequestVariant2Model))
@@ -653,6 +685,16 @@ namespace Moonshot
                     return new global::Moonshot.JsonConverters.KimiK31ProChatRequestVariant2ModelNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Moonshot.KimiK31ProChatRequestVariant2ReasoningEffort))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK31ProChatRequestVariant2ReasoningEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK31ProChatRequestVariant2ReasoningEffort?))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK31ProChatRequestVariant2ReasoningEffortNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestVariant2Model))
                 {
                     return new global::Moonshot.JsonConverters.KimiK3ChatRequestVariant2ModelJsonConverter();
@@ -661,6 +703,16 @@ namespace Moonshot
                 if (typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestVariant2Model?))
                 {
                     return new global::Moonshot.JsonConverters.KimiK3ChatRequestVariant2ModelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestVariant2ReasoningEffort))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK3ChatRequestVariant2ReasoningEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK3ChatRequestVariant2ReasoningEffort?))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK3ChatRequestVariant2ReasoningEffortNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Moonshot.KimiK26ChatRequestVariant2Model))
