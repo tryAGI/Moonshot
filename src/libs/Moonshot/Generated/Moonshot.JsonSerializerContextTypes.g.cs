@@ -290,1227 +290,1371 @@ namespace Moonshot
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK3ChatRequestBaseVariant2ReasoningEffort? Type63 { get; set; }
+        public global::Moonshot.KimiK32FlashChatRequest? Type63 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK31ProChatRequest? Type64 { get; set; }
+        public global::Moonshot.KimiK32FlashChatRequestVariant2? Type64 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK31ProChatRequestVariant2? Type65 { get; set; }
+        public global::Moonshot.KimiK32FlashChatRequestVariant2Model? Type65 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK31ProChatRequestVariant2Model? Type66 { get; set; }
+        public global::Moonshot.KimiK32FlashChatRequestVariant2ReasoningEffort? Type66 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK3ChatRequest? Type67 { get; set; }
+        public global::Moonshot.KimiK31ProChatRequest? Type67 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK3ChatRequestVariant2? Type68 { get; set; }
+        public global::Moonshot.KimiK31ProChatRequestVariant2? Type68 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK3ChatRequestVariant2Model? Type69 { get; set; }
+        public global::Moonshot.KimiK31ProChatRequestVariant2Model? Type69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK26ChatRequest? Type70 { get; set; }
+        public global::Moonshot.KimiK31ProChatRequestVariant2ReasoningEffort? Type70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK26ChatRequestVariant2? Type71 { get; set; }
+        public global::Moonshot.KimiK3ChatRequest? Type71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK26ChatRequestVariant2Model? Type72 { get; set; }
+        public global::Moonshot.KimiK3ChatRequestVariant2? Type72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK26ChatRequestVariant2Thinking? Type73 { get; set; }
+        public global::Moonshot.KimiK3ChatRequestVariant2Model? Type73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK26ChatRequestVariant2ThinkingType? Type74 { get; set; }
+        public global::Moonshot.KimiK3ChatRequestVariant2ReasoningEffort? Type74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK26ChatRequestVariant2ThinkingKeep? Type75 { get; set; }
+        public global::Moonshot.KimiK26ChatRequest? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK27CodeChatRequest? Type76 { get; set; }
+        public global::Moonshot.KimiK26ChatRequestVariant2? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK27CodeChatRequestVariant2? Type77 { get; set; }
+        public global::Moonshot.KimiK26ChatRequestVariant2Model? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK27CodeChatRequestVariant2Model? Type78 { get; set; }
+        public global::Moonshot.KimiK26ChatRequestVariant2Thinking? Type78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK27CodeChatRequestVariant2Thinking? Type79 { get; set; }
+        public global::Moonshot.KimiK26ChatRequestVariant2ThinkingType? Type79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK27CodeChatRequestVariant2ThinkingType? Type80 { get; set; }
+        public global::Moonshot.KimiK26ChatRequestVariant2ThinkingKeep? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.KimiK27CodeChatRequestVariant2ThinkingKeep? Type81 { get; set; }
+        public global::Moonshot.KimiK27CodeChatRequest? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponse? Type82 { get; set; }
+        public global::Moonshot.KimiK27CodeChatRequestVariant2? Type82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.DateTimeOffset? Type83 { get; set; }
+        public global::Moonshot.KimiK27CodeChatRequestVariant2Model? Type83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ChatCompletionResponseChoice>? Type84 { get; set; }
+        public global::Moonshot.KimiK27CodeChatRequestVariant2Thinking? Type84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponseChoice? Type85 { get; set; }
+        public global::Moonshot.KimiK27CodeChatRequestVariant2ThinkingType? Type85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponseChoiceMessage? Type86 { get; set; }
+        public global::Moonshot.KimiK27CodeChatRequestVariant2ThinkingKeep? Type86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponseChoiceMessageRole? Type87 { get; set; }
+        public global::Moonshot.ChatCompletionResponse? Type87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ChatCompletionResponseChoiceMessageToolCall>? Type88 { get; set; }
+        public global::System.DateTimeOffset? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponseChoiceMessageToolCall? Type89 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ChatCompletionResponseChoice>? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponseChoiceMessageToolCallType? Type90 { get; set; }
+        public global::Moonshot.ChatCompletionResponseChoice? Type90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponseChoiceMessageToolCallFunction? Type91 { get; set; }
+        public global::Moonshot.ChatCompletionResponseChoiceMessage? Type91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponseChoiceFinishReason? Type92 { get; set; }
+        public global::Moonshot.ChatCompletionResponseChoiceMessageRole? Type92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponseUsage? Type93 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ChatCompletionResponseChoiceMessageToolCall>? Type93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionResponseUsagePromptTokensDetails? Type94 { get; set; }
+        public global::Moonshot.ChatCompletionResponseChoiceMessageToolCall? Type94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionChunk? Type95 { get; set; }
+        public global::Moonshot.ChatCompletionResponseChoiceMessageToolCallType? Type95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ChoiceDelta>? Type96 { get; set; }
+        public global::Moonshot.ChatCompletionResponseChoiceMessageToolCallFunction? Type96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChoiceDelta? Type97 { get; set; }
+        public global::Moonshot.ChatCompletionResponseChoiceFinishReason? Type97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionChunkUsage? Type98 { get; set; }
+        public global::Moonshot.ChatCompletionResponseUsage? Type98 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChatCompletionChunkUsagePromptTokensDetails? Type99 { get; set; }
+        public global::Moonshot.ChatCompletionResponseUsagePromptTokensDetails? Type99 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChoiceDeltaDelta? Type100 { get; set; }
+        public global::Moonshot.ChatCompletionChunk? Type100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ChoiceDeltaDeltaToolCall>? Type101 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ChoiceDelta>? Type101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChoiceDeltaDeltaToolCall? Type102 { get; set; }
+        public global::Moonshot.ChoiceDelta? Type102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChoiceDeltaDeltaToolCallType? Type103 { get; set; }
+        public global::Moonshot.ChatCompletionChunkUsage? Type103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChoiceDeltaDeltaToolCallFunction? Type104 { get; set; }
+        public global::Moonshot.ChatCompletionChunkUsagePromptTokensDetails? Type104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChoiceDeltaFinishReason? Type105 { get; set; }
+        public global::Moonshot.ChoiceDeltaDelta? Type105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ChoiceDeltaUsage? Type106 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ChoiceDeltaDeltaToolCall>? Type106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequest? Type107 { get; set; }
+        public global::Moonshot.ChoiceDeltaDeltaToolCall? Type107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.OneOf<string, global::System.Collections.Generic.IList<global::Moonshot.ResponsesInputItem>>? Type108 { get; set; }
+        public global::Moonshot.ChoiceDeltaDeltaToolCallType? Type108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesInputItem>? Type109 { get; set; }
+        public global::Moonshot.ChoiceDeltaDeltaToolCallFunction? Type109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesInputItem? Type110 { get; set; }
+        public global::Moonshot.ChoiceDeltaFinishReason? Type110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequestReasoning? Type111 { get; set; }
+        public global::Moonshot.ChoiceDeltaUsage? Type111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequestReasoningEffort? Type112 { get; set; }
+        public global::Moonshot.ResponsesRequestBase? Type112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequestText? Type113 { get; set; }
+        public global::Moonshot.OneOf<string, global::System.Collections.Generic.IList<global::Moonshot.ResponsesInputItem>>? Type113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequestTextFormat? Type114 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesInputItem>? Type114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequestTextFormatType? Type115 { get; set; }
+        public global::Moonshot.ResponsesInputItem? Type115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesTool>? Type116 { get; set; }
+        public global::Moonshot.ResponsesRequestBaseText? Type116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesTool? Type117 { get; set; }
+        public global::Moonshot.ResponsesRequestBaseTextFormat? Type117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesToolChoice? Type118 { get; set; }
+        public global::Moonshot.ResponsesRequestBaseTextFormatType? Type118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesRequestIncludeItem>? Type119 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesTool>? Type119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequestIncludeItem? Type120 { get; set; }
+        public global::Moonshot.ResponsesTool? Type120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequestPromptCacheOptions? Type121 { get; set; }
+        public global::Moonshot.ResponsesToolChoice? Type121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequestPromptCacheOptionsMode? Type122 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesRequestBaseIncludeItem>? Type122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesRequestPromptCacheOptionsTtl? Type123 { get; set; }
+        public global::Moonshot.ResponsesRequestBaseIncludeItem? Type123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesMessageItem? Type124 { get; set; }
+        public global::Moonshot.ResponsesRequestBasePromptCacheOptions? Type124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesReasoningItem? Type125 { get; set; }
+        public global::Moonshot.ResponsesRequestBasePromptCacheOptionsMode? Type125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesFunctionCallItem? Type126 { get; set; }
+        public global::Moonshot.ResponsesRequestBasePromptCacheOptionsTtl? Type126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesFunctionCallOutputItem? Type127 { get; set; }
+        public global::Moonshot.KimiK32FlashResponsesRequest? Type127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolCallItem? Type128 { get; set; }
+        public global::Moonshot.KimiK32FlashResponsesRequestVariant2? Type128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolCallOutputItem? Type129 { get; set; }
+        public global::Moonshot.KimiK32FlashResponsesRequestVariant2Model? Type129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchCallItem? Type130 { get; set; }
+        public global::Moonshot.KimiK32FlashResponsesRequestVariant2Reasoning? Type130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesAdditionalToolsItem? Type131 { get; set; }
+        public global::Moonshot.KimiK32FlashResponsesRequestVariant2ReasoningEffort? Type131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesMessageItemType? Type132 { get; set; }
+        public global::Moonshot.KimiK31ProResponsesRequest? Type132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesMessageItemRole? Type133 { get; set; }
+        public global::Moonshot.KimiK31ProResponsesRequestVariant2? Type133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.OneOf<string, global::System.Collections.Generic.IList<global::Moonshot.ResponsesInputContentPart>>? Type134 { get; set; }
+        public global::Moonshot.KimiK31ProResponsesRequestVariant2Model? Type134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesInputContentPart>? Type135 { get; set; }
+        public global::Moonshot.KimiK31ProResponsesRequestVariant2Reasoning? Type135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesInputContentPart? Type136 { get; set; }
+        public global::Moonshot.KimiK31ProResponsesRequestVariant2ReasoningEffort? Type136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesMessageItemStatus? Type137 { get; set; }
+        public global::Moonshot.KimiK3ResponsesRequest? Type137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesReasoningItemType? Type138 { get; set; }
+        public global::Moonshot.KimiK3ResponsesRequestVariant2? Type138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesReasoningItemSummaryItem>? Type139 { get; set; }
+        public global::Moonshot.KimiK3ResponsesRequestVariant2Model? Type139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesReasoningItemSummaryItem? Type140 { get; set; }
+        public global::Moonshot.KimiK3ResponsesRequestVariant2Reasoning? Type140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesReasoningItemSummaryItemType? Type141 { get; set; }
+        public global::Moonshot.KimiK3ResponsesRequestVariant2ReasoningEffort? Type141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesReasoningItemContentItem>? Type142 { get; set; }
+        public global::Moonshot.ResponsesMessageItem? Type142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesReasoningItemContentItem? Type143 { get; set; }
+        public global::Moonshot.ResponsesReasoningItem? Type143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesReasoningItemContentItemType? Type144 { get; set; }
+        public global::Moonshot.ResponsesFunctionCallItem? Type144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesReasoningItemStatus? Type145 { get; set; }
+        public global::Moonshot.ResponsesFunctionCallOutputItem? Type145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesFunctionCallItemType? Type146 { get; set; }
+        public global::Moonshot.ResponsesCustomToolCallItem? Type146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesFunctionCallItemStatus? Type147 { get; set; }
+        public global::Moonshot.ResponsesCustomToolCallOutputItem? Type147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesFunctionCallOutputItemType? Type148 { get; set; }
+        public global::Moonshot.ResponsesWebSearchCallItem? Type148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesFunctionCallOutputItemStatus? Type149 { get; set; }
+        public global::Moonshot.ResponsesAdditionalToolsItem? Type149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolCallItemType? Type150 { get; set; }
+        public global::Moonshot.ResponsesMessageItemType? Type150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolCallItemStatus? Type151 { get; set; }
+        public global::Moonshot.ResponsesMessageItemRole? Type151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolCallOutputItemType? Type152 { get; set; }
+        public global::Moonshot.OneOf<string, global::System.Collections.Generic.IList<global::Moonshot.ResponsesInputContentPart>>? Type152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolCallOutputItemStatus? Type153 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesInputContentPart>? Type153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchCallItemType? Type154 { get; set; }
+        public global::Moonshot.ResponsesInputContentPart? Type154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchCallItemStatus? Type155 { get; set; }
+        public global::Moonshot.ResponsesMessageItemStatus? Type155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchCallItemAction? Type156 { get; set; }
+        public global::Moonshot.ResponsesReasoningItemType? Type156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchCallItemActionType? Type157 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesReasoningItemSummaryItem>? Type157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesAdditionalToolsItemType? Type158 { get; set; }
+        public global::Moonshot.ResponsesReasoningItemSummaryItem? Type158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesAdditionalToolsItemRole? Type159 { get; set; }
+        public global::Moonshot.ResponsesReasoningItemSummaryItemType? Type159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesInputContentPartInputText? Type160 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesReasoningItemContentItem>? Type160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesInputContentPartInputTextType? Type161 { get; set; }
+        public global::Moonshot.ResponsesReasoningItemContentItem? Type161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesInputContentPartInputImage? Type162 { get; set; }
+        public global::Moonshot.ResponsesReasoningItemContentItemType? Type162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesInputContentPartInputImageType? Type163 { get; set; }
+        public global::Moonshot.ResponsesReasoningItemStatus? Type163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesInputContentPartInputImageDetail? Type164 { get; set; }
+        public global::Moonshot.ResponsesFunctionCallItemType? Type164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesInputContentPartOutputText? Type165 { get; set; }
+        public global::Moonshot.ResponsesFunctionCallItemStatus? Type165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesInputContentPartOutputTextType? Type166 { get; set; }
+        public global::Moonshot.ResponsesFunctionCallOutputItemType? Type166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesFunctionTool? Type167 { get; set; }
+        public global::Moonshot.ResponsesFunctionCallOutputItemStatus? Type167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomTool? Type168 { get; set; }
+        public global::Moonshot.ResponsesCustomToolCallItemType? Type168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesNamespaceTool? Type169 { get; set; }
+        public global::Moonshot.ResponsesCustomToolCallItemStatus? Type169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchTool? Type170 { get; set; }
+        public global::Moonshot.ResponsesCustomToolCallOutputItemType? Type170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesToolDiscriminator? Type171 { get; set; }
+        public global::Moonshot.ResponsesCustomToolCallOutputItemStatus? Type171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesToolDiscriminatorType? Type172 { get; set; }
+        public global::Moonshot.ResponsesWebSearchCallItemType? Type172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesFunctionToolType? Type173 { get; set; }
+        public global::Moonshot.ResponsesWebSearchCallItemStatus? Type173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolType? Type174 { get; set; }
+        public global::Moonshot.ResponsesWebSearchCallItemAction? Type174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolName? Type175 { get; set; }
+        public global::Moonshot.ResponsesWebSearchCallItemActionType? Type175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolFormat? Type176 { get; set; }
+        public global::Moonshot.ResponsesAdditionalToolsItemType? Type176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolFormatType? Type177 { get; set; }
+        public global::Moonshot.ResponsesAdditionalToolsItemRole? Type177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesCustomToolFormatSyntax? Type178 { get; set; }
+        public global::Moonshot.ResponsesInputContentPartInputText? Type178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesNamespaceToolType? Type179 { get; set; }
+        public global::Moonshot.ResponsesInputContentPartInputTextType? Type179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.OneOf<global::Moonshot.ResponsesFunctionTool, global::Moonshot.ResponsesCustomTool>>? Type180 { get; set; }
+        public global::Moonshot.ResponsesInputContentPartInputImage? Type180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.OneOf<global::Moonshot.ResponsesFunctionTool, global::Moonshot.ResponsesCustomTool>? Type181 { get; set; }
+        public global::Moonshot.ResponsesInputContentPartInputImageType? Type181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchToolType? Type182 { get; set; }
+        public global::Moonshot.ResponsesInputContentPartInputImageDetail? Type182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchToolFilters? Type183 { get; set; }
+        public global::Moonshot.ResponsesInputContentPartOutputText? Type183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesWebSearchToolSearchContentType>? Type184 { get; set; }
+        public global::Moonshot.ResponsesInputContentPartOutputTextType? Type184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchToolSearchContentType? Type185 { get; set; }
+        public global::Moonshot.ResponsesFunctionTool? Type185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesWebSearchToolImageSettings? Type186 { get; set; }
+        public global::Moonshot.ResponsesCustomTool? Type186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesResponse? Type187 { get; set; }
+        public global::Moonshot.ResponsesNamespaceTool? Type187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesResponseObject? Type188 { get; set; }
+        public global::Moonshot.ResponsesWebSearchTool? Type188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesResponseStatus? Type189 { get; set; }
+        public global::Moonshot.ResponsesToolDiscriminator? Type189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputItem>? Type190 { get; set; }
+        public global::Moonshot.ResponsesToolDiscriminatorType? Type190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputItem? Type191 { get; set; }
+        public global::Moonshot.ResponsesFunctionToolType? Type191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesUsage? Type192 { get; set; }
+        public global::Moonshot.ResponsesCustomToolType? Type192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesResponseIncompleteDetails? Type193 { get; set; }
+        public global::Moonshot.ResponsesCustomToolName? Type193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesResponseIncompleteDetailsReason? Type194 { get; set; }
+        public global::Moonshot.ResponsesCustomToolFormat? Type194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesResponseError? Type195 { get; set; }
+        public global::Moonshot.ResponsesCustomToolFormatType? Type195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public double? Type196 { get; set; }
+        public global::Moonshot.ResponsesCustomToolFormatSyntax? Type196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesResponsePromptCacheOptions? Type197 { get; set; }
+        public global::Moonshot.ResponsesNamespaceToolType? Type197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesResponsePromptCacheOptionsMode? Type198 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.OneOf<global::Moonshot.ResponsesFunctionTool, global::Moonshot.ResponsesCustomTool>>? Type198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesResponsePromptCacheOptionsTtl? Type199 { get; set; }
+        public global::Moonshot.OneOf<global::Moonshot.ResponsesFunctionTool, global::Moonshot.ResponsesCustomTool>? Type199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputReasoningItem? Type200 { get; set; }
+        public global::Moonshot.ResponsesWebSearchToolType? Type200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputMessageItem? Type201 { get; set; }
+        public global::Moonshot.ResponsesWebSearchToolFilters? Type201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputFunctionCallItem? Type202 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesWebSearchToolSearchContentType>? Type202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputCustomToolCallItem? Type203 { get; set; }
+        public global::Moonshot.ResponsesWebSearchToolSearchContentType? Type203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputWebSearchCallItem? Type204 { get; set; }
+        public global::Moonshot.ResponsesWebSearchToolImageSettings? Type204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputItemDiscriminator? Type205 { get; set; }
+        public global::Moonshot.ResponsesResponse? Type205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputItemDiscriminatorType? Type206 { get; set; }
+        public global::Moonshot.ResponsesResponseObject? Type206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputReasoningItemType? Type207 { get; set; }
+        public global::Moonshot.ResponsesResponseStatus? Type207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputReasoningItemSummaryItem>? Type208 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputItem>? Type208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputReasoningItemSummaryItem? Type209 { get; set; }
+        public global::Moonshot.ResponsesOutputItem? Type209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputReasoningItemSummaryItemType? Type210 { get; set; }
+        public global::Moonshot.ResponsesUsage? Type210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputReasoningItemStatus? Type211 { get; set; }
+        public global::Moonshot.ResponsesResponseIncompleteDetails? Type211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputMessageItemType? Type212 { get; set; }
+        public global::Moonshot.ResponsesResponseIncompleteDetailsReason? Type212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputMessageItemRole? Type213 { get; set; }
+        public global::Moonshot.ResponsesResponseError? Type213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputMessageItemContentItem>? Type214 { get; set; }
+        public double? Type214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputMessageItemContentItem? Type215 { get; set; }
+        public global::Moonshot.ResponsesResponsePromptCacheOptions? Type215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputMessageItemContentItemType? Type216 { get; set; }
+        public global::Moonshot.ResponsesResponsePromptCacheOptionsMode? Type216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputMessageItemStatus? Type217 { get; set; }
+        public global::Moonshot.ResponsesResponsePromptCacheOptionsTtl? Type217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputFunctionCallItemType? Type218 { get; set; }
+        public global::Moonshot.ResponsesOutputReasoningItem? Type218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputFunctionCallItemStatus? Type219 { get; set; }
+        public global::Moonshot.ResponsesOutputMessageItem? Type219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputCustomToolCallItemType? Type220 { get; set; }
+        public global::Moonshot.ResponsesOutputFunctionCallItem? Type220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputCustomToolCallItemStatus? Type221 { get; set; }
+        public global::Moonshot.ResponsesOutputCustomToolCallItem? Type221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputWebSearchCallItemType? Type222 { get; set; }
+        public global::Moonshot.ResponsesOutputWebSearchCallItem? Type222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputWebSearchCallItemStatus? Type223 { get; set; }
+        public global::Moonshot.ResponsesOutputItemDiscriminator? Type223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputWebSearchCallItemAction? Type224 { get; set; }
+        public global::Moonshot.ResponsesOutputItemDiscriminatorType? Type224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputWebSearchCallItemActionType? Type225 { get; set; }
+        public global::Moonshot.ResponsesOutputReasoningItemType? Type225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputWebSearchCallItemActionSource>? Type226 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputReasoningItemSummaryItem>? Type226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputWebSearchCallItemActionSource? Type227 { get; set; }
+        public global::Moonshot.ResponsesOutputReasoningItemSummaryItem? Type227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputWebSearchCallItemActionSourceType? Type228 { get; set; }
+        public global::Moonshot.ResponsesOutputReasoningItemSummaryItemType? Type228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputWebSearchCallItemResult>? Type229 { get; set; }
+        public global::Moonshot.ResponsesOutputReasoningItemStatus? Type229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputWebSearchCallItemResult? Type230 { get; set; }
+        public global::Moonshot.ResponsesOutputMessageItemType? Type230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesOutputWebSearchCallItemResultType? Type231 { get; set; }
+        public global::Moonshot.ResponsesOutputMessageItemRole? Type231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesUsageInputTokensDetails? Type232 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputMessageItemContentItem>? Type232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesUsageOutputTokensDetails? Type233 { get; set; }
+        public global::Moonshot.ResponsesOutputMessageItemContentItem? Type233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesStreamEvent? Type234 { get; set; }
+        public global::Moonshot.ResponsesOutputMessageItemContentItemType? Type234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ResponsesStreamEventType? Type235 { get; set; }
+        public global::Moonshot.ResponsesOutputMessageItemStatus? Type235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.BalanceResponse? Type236 { get; set; }
+        public global::Moonshot.ResponsesOutputFunctionCallItemType? Type236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.BalanceResponseData? Type237 { get; set; }
+        public global::Moonshot.ResponsesOutputFunctionCallItemStatus? Type237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public float? Type238 { get; set; }
+        public global::Moonshot.ResponsesOutputCustomToolCallItemType? Type238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.EstimateTokenRequest? Type239 { get; set; }
+        public global::Moonshot.ResponsesOutputCustomToolCallItemStatus? Type239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.EstimateTokenRequestModel? Type240 { get; set; }
+        public global::Moonshot.ResponsesOutputWebSearchCallItemType? Type240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.EstimateTokenResponse? Type241 { get; set; }
+        public global::Moonshot.ResponsesOutputWebSearchCallItemStatus? Type241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.EstimateTokenResponseData? Type242 { get; set; }
+        public global::Moonshot.ResponsesOutputWebSearchCallItemAction? Type242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.SignatureVerifyRequest? Type243 { get; set; }
+        public global::Moonshot.ResponsesOutputWebSearchCallItemActionType? Type243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public long? Type244 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputWebSearchCallItemActionSource>? Type244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.SignatureVerifyResponse? Type245 { get; set; }
+        public global::Moonshot.ResponsesOutputWebSearchCallItemActionSource? Type245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.FileObject? Type246 { get; set; }
+        public global::Moonshot.ResponsesOutputWebSearchCallItemActionSourceType? Type246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.FileObjectPurpose? Type247 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ResponsesOutputWebSearchCallItemResult>? Type247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.FileListResponse? Type248 { get; set; }
+        public global::Moonshot.ResponsesOutputWebSearchCallItemResult? Type248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.FileObject>? Type249 { get; set; }
+        public global::Moonshot.ResponsesOutputWebSearchCallItemResultType? Type249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.FileDeleteResponse? Type250 { get; set; }
+        public global::Moonshot.ResponsesUsageInputTokensDetails? Type250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.BatchCreateRequest? Type251 { get; set; }
+        public global::Moonshot.ResponsesUsageOutputTokensDetails? Type251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.BatchCreateRequestEndpoint? Type252 { get; set; }
+        public global::Moonshot.ResponsesStreamEvent? Type252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, string>? Type253 { get; set; }
+        public global::Moonshot.ResponsesStreamEventType? Type253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.BatchRequestCounts? Type254 { get; set; }
+        public global::Moonshot.BalanceResponse? Type254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.BatchObject? Type255 { get; set; }
+        public global::Moonshot.BalanceResponseData? Type255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.BatchObjectStatus? Type256 { get; set; }
+        public float? Type256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.BatchListResponse? Type257 { get; set; }
+        public global::Moonshot.EstimateTokenRequest? Type257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.BatchObject>? Type258 { get; set; }
+        public global::Moonshot.EstimateTokenRequestModel? Type258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsSearchRequest? Type259 { get; set; }
+        public global::Moonshot.EstimateTokenResponse? Type259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsSearchResponse? Type260 { get; set; }
+        public global::Moonshot.EstimateTokenResponseData? Type260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ToolsSearchResult>? Type261 { get; set; }
+        public global::Moonshot.SignatureVerifyRequest? Type261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsSearchResult? Type262 { get; set; }
+        public long? Type262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsSearchProRequest? Type263 { get; set; }
+        public global::Moonshot.SignatureVerifyResponse? Type263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsSearchTimeWindow? Type264 { get; set; }
+        public global::Moonshot.FileObject? Type264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsSearchProResponse? Type265 { get; set; }
+        public global::Moonshot.FileObjectPurpose? Type265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ToolsSearchProResult>? Type266 { get; set; }
+        public global::Moonshot.FileListResponse? Type266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsSearchProResult? Type267 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.FileObject>? Type267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.ToolsSearchProChunk>? Type268 { get; set; }
+        public global::Moonshot.FileDeleteResponse? Type268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsSearchProChunk? Type269 { get; set; }
+        public global::Moonshot.BatchCreateRequest? Type269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsFetchRequest? Type270 { get; set; }
+        public global::Moonshot.BatchCreateRequestEndpoint? Type270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ToolsFetchResponse? Type271 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, string>? Type271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ErrorResponse? Type272 { get; set; }
+        public global::Moonshot.BatchRequestCounts? Type272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.ErrorResponseError? Type273 { get; set; }
+        public global::Moonshot.BatchObject? Type273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesTextBlockParam? Type274 { get; set; }
+        public global::Moonshot.BatchObjectStatus? Type274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesTextBlockParamType? Type275 { get; set; }
+        public global::Moonshot.BatchListResponse? Type275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParam? Type276 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.BatchObject>? Type276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamRole? Type277 { get; set; }
+        public global::Moonshot.ToolsSearchRequest? Type277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemText? Type278 { get; set; }
+        public global::Moonshot.ToolsSearchResponse? Type278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemTextType? Type279 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ToolsSearchResult>? Type279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemImage? Type280 { get; set; }
+        public global::Moonshot.ToolsSearchResult? Type280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemImageType? Type281 { get; set; }
+        public global::Moonshot.ToolsSearchProRequest? Type281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemImageSource? Type282 { get; set; }
+        public global::Moonshot.ToolsSearchTimeWindow? Type282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemImageSourceType? Type283 { get; set; }
+        public global::Moonshot.ToolsSearchProResponse? Type283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemImageSourceMediaType? Type284 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ToolsSearchProResult>? Type284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemThinking? Type285 { get; set; }
+        public global::Moonshot.ToolsSearchProResult? Type285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemThinkingType? Type286 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.ToolsSearchProChunk>? Type286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolUse? Type287 { get; set; }
+        public global::Moonshot.ToolsSearchProChunk? Type287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolUseType? Type288 { get; set; }
+        public global::Moonshot.ToolsFetchRequest? Type288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResult? Type289 { get; set; }
+        public global::Moonshot.ToolsFetchResponse? Type289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultType? Type290 { get; set; }
+        public global::Moonshot.ErrorResponse? Type290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemText? Type291 { get; set; }
+        public global::Moonshot.ErrorResponseError? Type291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemTextType? Type292 { get; set; }
+        public global::Moonshot.MessagesTextBlockParam? Type292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImage? Type293 { get; set; }
+        public global::Moonshot.MessagesTextBlockParamType? Type293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageType? Type294 { get; set; }
+        public global::Moonshot.MessagesMessageParam? Type294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageSource? Type295 { get; set; }
+        public global::Moonshot.MessagesMessageParamRole? Type295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageSourceType? Type296 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemText? Type296 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageSourceMediaType? Type297 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemTextType? Type297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesTool? Type298 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemImage? Type298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesToolType? Type299 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemImageType? Type299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesToolChoice? Type300 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemImageSource? Type300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesToolChoiceType? Type301 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemImageSourceType? Type301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequest? Type302 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemImageSourceMediaType? Type302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequestModel? Type303 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemThinking? Type303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.MessagesMessageParam>? Type304 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemThinkingType? Type304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.OneOf<string, global::System.Collections.Generic.IList<global::Moonshot.MessagesTextBlockParam>>? Type305 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolUse? Type305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.MessagesTextBlockParam>? Type306 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolUseType? Type306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.MessagesTool>? Type307 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResult? Type307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequestMetadata? Type308 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultType? Type308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequestCacheControl? Type309 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemText? Type309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequestCacheControlType? Type310 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemTextType? Type310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequestCacheControlTtl? Type311 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImage? Type311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequestOutputConfig? Type312 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageType? Type312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequestOutputConfigEffort? Type313 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageSource? Type313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequestOutputConfigFormat? Type314 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageSourceType? Type314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesRequestOutputConfigFormatType? Type315 { get; set; }
+        public global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageSourceMediaType? Type315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponse? Type316 { get; set; }
+        public global::Moonshot.MessagesTool? Type316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseType? Type317 { get; set; }
+        public global::Moonshot.MessagesToolType? Type317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseRole? Type318 { get; set; }
+        public global::Moonshot.MessagesToolChoice? Type318 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.OneOf<global::Moonshot.MessagesResponseContentItemThinking, global::Moonshot.MessagesResponseContentItemText, global::Moonshot.MessagesResponseContentItemToolUse>>? Type319 { get; set; }
+        public global::Moonshot.MessagesToolChoiceType? Type319 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.OneOf<global::Moonshot.MessagesResponseContentItemThinking, global::Moonshot.MessagesResponseContentItemText, global::Moonshot.MessagesResponseContentItemToolUse>? Type320 { get; set; }
+        public global::Moonshot.MessagesOutputFormat? Type320 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseContentItemThinking? Type321 { get; set; }
+        public global::Moonshot.MessagesOutputFormatType? Type321 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseContentItemThinkingType? Type322 { get; set; }
+        public global::Moonshot.MessagesRequestBase? Type322 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseContentItemText? Type323 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.MessagesMessageParam>? Type323 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseContentItemTextType? Type324 { get; set; }
+        public global::Moonshot.OneOf<string, global::System.Collections.Generic.IList<global::Moonshot.MessagesTextBlockParam>>? Type324 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseContentItemToolUse? Type325 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.MessagesTextBlockParam>? Type325 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseContentItemToolUseType? Type326 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.MessagesTool>? Type326 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseStopReason? Type327 { get; set; }
+        public global::Moonshot.MessagesRequestBaseMetadata? Type327 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseUsage? Type328 { get; set; }
+        public global::Moonshot.MessagesRequestBaseCacheControl? Type328 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseUsageCacheCreation? Type329 { get; set; }
+        public global::Moonshot.MessagesRequestBaseCacheControlType? Type329 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesResponseUsageOutputTokensDetails? Type330 { get; set; }
+        public global::Moonshot.MessagesRequestBaseCacheControlTtl? Type330 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEvent? Type331 { get; set; }
+        public global::Moonshot.KimiK32FlashMessagesRequest? Type331 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageStart? Type332 { get; set; }
+        public global::Moonshot.KimiK32FlashMessagesRequestVariant2? Type332 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageStartType? Type333 { get; set; }
+        public global::Moonshot.KimiK32FlashMessagesRequestVariant2Model? Type333 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStart? Type334 { get; set; }
+        public global::Moonshot.KimiK32FlashMessagesRequestVariant2OutputConfig? Type334 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStartType? Type335 { get; set; }
+        public global::Moonshot.KimiK32FlashMessagesRequestVariant2OutputConfigEffort? Type335 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockThinking? Type336 { get; set; }
+        public global::Moonshot.KimiK31ProMessagesRequest? Type336 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockThinkingType? Type337 { get; set; }
+        public global::Moonshot.KimiK31ProMessagesRequestVariant2? Type337 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockText? Type338 { get; set; }
+        public global::Moonshot.KimiK31ProMessagesRequestVariant2Model? Type338 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockTextType? Type339 { get; set; }
+        public global::Moonshot.KimiK31ProMessagesRequestVariant2OutputConfig? Type339 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockToolUse? Type340 { get; set; }
+        public global::Moonshot.KimiK31ProMessagesRequestVariant2OutputConfigEffort? Type340 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockToolUseType? Type341 { get; set; }
+        public global::Moonshot.KimiK3MessagesRequest? Type341 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockDelta? Type342 { get; set; }
+        public global::Moonshot.KimiK3MessagesRequestVariant2? Type342 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockDeltaType? Type343 { get; set; }
+        public global::Moonshot.KimiK3MessagesRequestVariant2Model? Type343 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockDeltaDelta? Type344 { get; set; }
+        public global::Moonshot.KimiK3MessagesRequestVariant2OutputConfig? Type344 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockDeltaDeltaType? Type345 { get; set; }
+        public global::Moonshot.KimiK3MessagesRequestVariant2OutputConfigEffort? Type345 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStop? Type346 { get; set; }
+        public global::Moonshot.MessagesResponse? Type346 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventContentBlockStopType? Type347 { get; set; }
+        public global::Moonshot.MessagesResponseType? Type347 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageDelta? Type348 { get; set; }
+        public global::Moonshot.MessagesResponseRole? Type348 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageDeltaType? Type349 { get; set; }
+        public global::System.Collections.Generic.IList<global::Moonshot.OneOf<global::Moonshot.MessagesResponseContentItemThinking, global::Moonshot.MessagesResponseContentItemText, global::Moonshot.MessagesResponseContentItemToolUse>>? Type349 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageDeltaDelta? Type350 { get; set; }
+        public global::Moonshot.OneOf<global::Moonshot.MessagesResponseContentItemThinking, global::Moonshot.MessagesResponseContentItemText, global::Moonshot.MessagesResponseContentItemToolUse>? Type350 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageDeltaDeltaStopReason? Type351 { get; set; }
+        public global::Moonshot.MessagesResponseContentItemThinking? Type351 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageDeltaUsage? Type352 { get; set; }
+        public global::Moonshot.MessagesResponseContentItemThinkingType? Type352 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageDeltaUsageCacheCreation? Type353 { get; set; }
+        public global::Moonshot.MessagesResponseContentItemText? Type353 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageDeltaUsageOutputTokensDetails? Type354 { get; set; }
+        public global::Moonshot.MessagesResponseContentItemTextType? Type354 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageStop? Type355 { get; set; }
+        public global::Moonshot.MessagesResponseContentItemToolUse? Type355 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesStreamEventMessageStopType? Type356 { get; set; }
+        public global::Moonshot.MessagesResponseContentItemToolUseType? Type356 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesErrorResponse? Type357 { get; set; }
+        public global::Moonshot.MessagesResponseStopReason? Type357 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesErrorResponseType? Type358 { get; set; }
+        public global::Moonshot.MessagesResponseUsage? Type358 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.MessagesErrorResponseError? Type359 { get; set; }
+        public global::Moonshot.MessagesResponseUsageCacheCreation? Type359 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.CreateFilesRequest? Type360 { get; set; }
+        public global::Moonshot.MessagesResponseUsageOutputTokensDetails? Type360 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type361 { get; set; }
+        public global::Moonshot.MessagesStreamEvent? Type361 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.CreateFilesRequestPurpose? Type362 { get; set; }
+        public global::Moonshot.MessagesStreamEventMessageStart? Type362 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.CreateChatCompletionsRequest? Type363 { get; set; }
+        public global::Moonshot.MessagesStreamEventMessageStartType? Type363 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.CreateChatCompletionsRequestDiscriminator? Type364 { get; set; }
+        public global::Moonshot.MessagesStreamEventContentBlockStart? Type364 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.CreateChatCompletionsRequestDiscriminatorModel? Type365 { get; set; }
+        public global::Moonshot.MessagesStreamEventContentBlockStartType? Type365 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.GetModelsResponse? Type366 { get; set; }
+        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockThinking? Type366 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Moonshot.GetModelsResponseDataItem>? Type367 { get; set; }
+        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockThinkingType? Type367 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Moonshot.GetModelsResponseDataItem? Type368 { get; set; }
+        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockText? Type368 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockTextType? Type369 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockToolUse? Type370 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventContentBlockStartContentBlockToolUseType? Type371 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventContentBlockDelta? Type372 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventContentBlockDeltaType? Type373 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventContentBlockDeltaDelta? Type374 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventContentBlockDeltaDeltaType? Type375 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventContentBlockStop? Type376 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventContentBlockStopType? Type377 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventMessageDelta? Type378 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventMessageDeltaType? Type379 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventMessageDeltaDelta? Type380 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventMessageDeltaDeltaStopReason? Type381 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventMessageDeltaUsage? Type382 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventMessageDeltaUsageCacheCreation? Type383 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventMessageDeltaUsageOutputTokensDetails? Type384 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventMessageStop? Type385 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesStreamEventMessageStopType? Type386 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesErrorResponse? Type387 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesErrorResponseType? Type388 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.MessagesErrorResponseError? Type389 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateFilesRequest? Type390 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public byte[]? Type391 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateFilesRequestPurpose? Type392 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateChatCompletionsRequest? Type393 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateChatCompletionsRequestDiscriminator? Type394 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateChatCompletionsRequestDiscriminatorModel? Type395 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateResponsesRequest? Type396 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateResponsesRequestDiscriminator? Type397 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateResponsesRequestDiscriminatorModel? Type398 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateAnthropicV1MessagesRequest? Type399 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateAnthropicV1MessagesRequestDiscriminator? Type400 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.CreateAnthropicV1MessagesRequestDiscriminatorModel? Type401 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.GetModelsResponse? Type402 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Moonshot.GetModelsResponseDataItem>? Type403 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Moonshot.GetModelsResponseDataItem? Type404 { get; set; }
 
         /// <summary>
         ///
@@ -1575,7 +1719,7 @@ namespace Moonshot
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Moonshot.ResponsesRequestIncludeItem>? ListType15 { get; set; }
+        public global::System.Collections.Generic.List<global::Moonshot.ResponsesRequestBaseIncludeItem>? ListType15 { get; set; }
         /// <summary>
         ///
         /// </summary>

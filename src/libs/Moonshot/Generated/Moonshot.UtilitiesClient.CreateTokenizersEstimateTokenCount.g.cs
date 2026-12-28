@@ -572,7 +572,7 @@ namespace Moonshot
         /// </summary>
         /// <param name="model">
         /// Model ID<br/>
-        /// Default Value: kimi-k3.1-pro
+        /// Default Value: kimi-k3.2-flash
         /// </param>
         /// <param name="messages">
         /// A list of messages in the conversation so far. Each element has the format {"role": "user", "content": "Hello"}. role supports system, user, assistant, or tool. content must not be empty
@@ -582,7 +582,7 @@ namespace Moonshot
         /// <exception cref="global::System.InvalidOperationException"></exception>
         public async global::System.Threading.Tasks.Task<global::Moonshot.EstimateTokenResponse> CreateTokenizersEstimateTokenCountAsync(
             global::System.Collections.Generic.IList<global::Moonshot.Message> messages,
-            global::Moonshot.EstimateTokenRequestModel model = global::Moonshot.EstimateTokenRequestModel.KimiK31Pro,
+            global::Moonshot.EstimateTokenRequestModel model = global::Moonshot.EstimateTokenRequestModel.KimiK32Flash,
             global::Moonshot.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {

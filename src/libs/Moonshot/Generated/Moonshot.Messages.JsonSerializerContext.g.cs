@@ -65,20 +65,32 @@ namespace Moonshot
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesToolType), TypeInfoPropertyName = "MessagesToolType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesToolChoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesToolChoiceType), TypeInfoPropertyName = "MessagesToolChoiceType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequest))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestModel), TypeInfoPropertyName = "MessagesRequestModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesOutputFormat))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesOutputFormatType), TypeInfoPropertyName = "MessagesOutputFormatType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestBase))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Moonshot.MessagesMessageParam>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.OneOf<string, global::System.Collections.Generic.IList<global::Moonshot.MessagesTextBlockParam>>), TypeInfoPropertyName = "OneOfStringIListMessagesTextBlockParam2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Moonshot.MessagesTextBlockParam>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Moonshot.MessagesTool>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestMetadata))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestCacheControl))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestCacheControlType), TypeInfoPropertyName = "MessagesRequestCacheControlType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestCacheControlTtl), TypeInfoPropertyName = "MessagesRequestCacheControlTtl2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestOutputConfig))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestOutputConfigEffort), TypeInfoPropertyName = "MessagesRequestOutputConfigEffort2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestOutputConfigFormat))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestOutputConfigFormatType), TypeInfoPropertyName = "MessagesRequestOutputConfigFormatType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestBaseMetadata))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestBaseCacheControl))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestBaseCacheControlType), TypeInfoPropertyName = "MessagesRequestBaseCacheControlType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestBaseCacheControlTtl), TypeInfoPropertyName = "MessagesRequestBaseCacheControlTtl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashMessagesRequest), TypeInfoPropertyName = "KimiK32FlashMessagesRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2Model), TypeInfoPropertyName = "KimiK32FlashMessagesRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2OutputConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2OutputConfigEffort), TypeInfoPropertyName = "KimiK32FlashMessagesRequestVariant2OutputConfigEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProMessagesRequest), TypeInfoPropertyName = "KimiK31ProMessagesRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2Model), TypeInfoPropertyName = "KimiK31ProMessagesRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2OutputConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2OutputConfigEffort), TypeInfoPropertyName = "KimiK31ProMessagesRequestVariant2OutputConfigEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3MessagesRequest), TypeInfoPropertyName = "KimiK3MessagesRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3MessagesRequestVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3MessagesRequestVariant2Model), TypeInfoPropertyName = "KimiK3MessagesRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3MessagesRequestVariant2OutputConfig))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3MessagesRequestVariant2OutputConfigEffort), TypeInfoPropertyName = "KimiK3MessagesRequestVariant2OutputConfigEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesResponseType), TypeInfoPropertyName = "MessagesResponseType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesResponseRole), TypeInfoPropertyName = "MessagesResponseRole2")]
@@ -123,6 +135,9 @@ namespace Moonshot
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesErrorResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesErrorResponseType), TypeInfoPropertyName = "MessagesErrorResponseType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesErrorResponseError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.CreateAnthropicV1MessagesRequest), TypeInfoPropertyName = "CreateAnthropicV1MessagesRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.CreateAnthropicV1MessagesRequestDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.CreateAnthropicV1MessagesRequestDiscriminatorModel), TypeInfoPropertyName = "CreateAnthropicV1MessagesRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesTextBlockParamType?), TypeInfoPropertyName = "NullableMessagesTextBlockParamType2")]
@@ -140,12 +155,19 @@ namespace Moonshot
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageSourceMediaType?), TypeInfoPropertyName = "NullableMessagesMessageParamContentVariant2ItemToolResultContentVariant2ItemImageSourceMediaType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesToolType?), TypeInfoPropertyName = "NullableMessagesToolType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesToolChoiceType?), TypeInfoPropertyName = "NullableMessagesToolChoiceType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestModel?), TypeInfoPropertyName = "NullableMessagesRequestModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesOutputFormatType?), TypeInfoPropertyName = "NullableMessagesOutputFormatType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.OneOf<string, global::System.Collections.Generic.IList<global::Moonshot.MessagesTextBlockParam>>?), TypeInfoPropertyName = "NullableOneOfStringIListMessagesTextBlockParam2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestCacheControlType?), TypeInfoPropertyName = "NullableMessagesRequestCacheControlType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestCacheControlTtl?), TypeInfoPropertyName = "NullableMessagesRequestCacheControlTtl2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestOutputConfigEffort?), TypeInfoPropertyName = "NullableMessagesRequestOutputConfigEffort2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestOutputConfigFormatType?), TypeInfoPropertyName = "NullableMessagesRequestOutputConfigFormatType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestBaseCacheControlType?), TypeInfoPropertyName = "NullableMessagesRequestBaseCacheControlType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesRequestBaseCacheControlTtl?), TypeInfoPropertyName = "NullableMessagesRequestBaseCacheControlTtl2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashMessagesRequest?), TypeInfoPropertyName = "NullableKimiK32FlashMessagesRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2Model?), TypeInfoPropertyName = "NullableKimiK32FlashMessagesRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2OutputConfigEffort?), TypeInfoPropertyName = "NullableKimiK32FlashMessagesRequestVariant2OutputConfigEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProMessagesRequest?), TypeInfoPropertyName = "NullableKimiK31ProMessagesRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2Model?), TypeInfoPropertyName = "NullableKimiK31ProMessagesRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2OutputConfigEffort?), TypeInfoPropertyName = "NullableKimiK31ProMessagesRequestVariant2OutputConfigEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3MessagesRequest?), TypeInfoPropertyName = "NullableKimiK3MessagesRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3MessagesRequestVariant2Model?), TypeInfoPropertyName = "NullableKimiK3MessagesRequestVariant2Model2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.KimiK3MessagesRequestVariant2OutputConfigEffort?), TypeInfoPropertyName = "NullableKimiK3MessagesRequestVariant2OutputConfigEffort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesResponseType?), TypeInfoPropertyName = "NullableMessagesResponseType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesResponseRole?), TypeInfoPropertyName = "NullableMessagesResponseRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.OneOf<global::Moonshot.MessagesResponseContentItemThinking, global::Moonshot.MessagesResponseContentItemText, global::Moonshot.MessagesResponseContentItemToolUse>?), TypeInfoPropertyName = "NullableOneOfMessagesResponseContentItemThinkingMessagesResponseContentItemTextMessagesResponseContentItemToolUse2")]
@@ -166,6 +188,8 @@ namespace Moonshot
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesStreamEventMessageDeltaDeltaStopReason?), TypeInfoPropertyName = "NullableMessagesStreamEventMessageDeltaDeltaStopReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesStreamEventMessageStopType?), TypeInfoPropertyName = "NullableMessagesStreamEventMessageStopType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.MessagesErrorResponseType?), TypeInfoPropertyName = "NullableMessagesErrorResponseType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.CreateAnthropicV1MessagesRequest?), TypeInfoPropertyName = "NullableCreateAnthropicV1MessagesRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.CreateAnthropicV1MessagesRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateAnthropicV1MessagesRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Moonshot.MessagesMessageParam>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Moonshot.OneOf<string, global::System.Collections.Generic.List<global::Moonshot.MessagesTextBlockParam>>))]
@@ -219,7 +243,11 @@ namespace Moonshot
         [global::System.ComponentModel.EditorBrowsable(global::System.ComponentModel.EditorBrowsableState.Never)]
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
+            options.Converters.Add(new global::Moonshot.JsonConverters.KimiK32FlashMessagesRequestJsonConverter());
+            options.Converters.Add(new global::Moonshot.JsonConverters.KimiK31ProMessagesRequestJsonConverter());
+            options.Converters.Add(new global::Moonshot.JsonConverters.KimiK3MessagesRequestJsonConverter());
             options.Converters.Add(new global::Moonshot.JsonConverters.MessagesStreamEventJsonConverter());
+            options.Converters.Add(new global::Moonshot.JsonConverters.CreateAnthropicV1MessagesRequestJsonConverter());
             options.Converters.Add(new global::Moonshot.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<object>>());
             options.Converters.Add(new global::Moonshot.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Moonshot.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<object>>());
@@ -313,25 +341,41 @@ namespace Moonshot
 
                     || typeToConvert == typeof(global::Moonshot.MessagesToolChoiceType?)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestModel)
+                    || typeToConvert == typeof(global::Moonshot.MessagesOutputFormatType)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestModel?)
+                    || typeToConvert == typeof(global::Moonshot.MessagesOutputFormatType?)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestCacheControlType)
+                    || typeToConvert == typeof(global::Moonshot.MessagesRequestBaseCacheControlType)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestCacheControlType?)
+                    || typeToConvert == typeof(global::Moonshot.MessagesRequestBaseCacheControlType?)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestCacheControlTtl)
+                    || typeToConvert == typeof(global::Moonshot.MessagesRequestBaseCacheControlTtl)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestCacheControlTtl?)
+                    || typeToConvert == typeof(global::Moonshot.MessagesRequestBaseCacheControlTtl?)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestOutputConfigEffort)
+                    || typeToConvert == typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2Model)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestOutputConfigEffort?)
+                    || typeToConvert == typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2Model?)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestOutputConfigFormatType)
+                    || typeToConvert == typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2OutputConfigEffort)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesRequestOutputConfigFormatType?)
+                    || typeToConvert == typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2OutputConfigEffort?)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2Model)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2Model?)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2OutputConfigEffort)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2OutputConfigEffort?)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK3MessagesRequestVariant2Model)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK3MessagesRequestVariant2Model?)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK3MessagesRequestVariant2OutputConfigEffort)
+
+                    || typeToConvert == typeof(global::Moonshot.KimiK3MessagesRequestVariant2OutputConfigEffort?)
 
                     || typeToConvert == typeof(global::Moonshot.MessagesResponseType)
 
@@ -403,7 +447,11 @@ namespace Moonshot
 
                     || typeToConvert == typeof(global::Moonshot.MessagesErrorResponseType)
 
-                    || typeToConvert == typeof(global::Moonshot.MessagesErrorResponseType?);
+                    || typeToConvert == typeof(global::Moonshot.MessagesErrorResponseType?)
+
+                    || typeToConvert == typeof(global::Moonshot.CreateAnthropicV1MessagesRequestDiscriminatorModel)
+
+                    || typeToConvert == typeof(global::Moonshot.CreateAnthropicV1MessagesRequestDiscriminatorModel?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -560,54 +608,94 @@ namespace Moonshot
                     return new global::Moonshot.JsonConverters.MessagesToolChoiceTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestModel))
+                if (typeToConvert == typeof(global::Moonshot.MessagesOutputFormatType))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestModelJsonConverter();
+                    return new global::Moonshot.JsonConverters.MessagesOutputFormatTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestModel?))
+                if (typeToConvert == typeof(global::Moonshot.MessagesOutputFormatType?))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestModelNullableJsonConverter();
+                    return new global::Moonshot.JsonConverters.MessagesOutputFormatTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestCacheControlType))
+                if (typeToConvert == typeof(global::Moonshot.MessagesRequestBaseCacheControlType))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestCacheControlTypeJsonConverter();
+                    return new global::Moonshot.JsonConverters.MessagesRequestBaseCacheControlTypeJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestCacheControlType?))
+                if (typeToConvert == typeof(global::Moonshot.MessagesRequestBaseCacheControlType?))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestCacheControlTypeNullableJsonConverter();
+                    return new global::Moonshot.JsonConverters.MessagesRequestBaseCacheControlTypeNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestCacheControlTtl))
+                if (typeToConvert == typeof(global::Moonshot.MessagesRequestBaseCacheControlTtl))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestCacheControlTtlJsonConverter();
+                    return new global::Moonshot.JsonConverters.MessagesRequestBaseCacheControlTtlJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestCacheControlTtl?))
+                if (typeToConvert == typeof(global::Moonshot.MessagesRequestBaseCacheControlTtl?))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestCacheControlTtlNullableJsonConverter();
+                    return new global::Moonshot.JsonConverters.MessagesRequestBaseCacheControlTtlNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestOutputConfigEffort))
+                if (typeToConvert == typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2Model))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestOutputConfigEffortJsonConverter();
+                    return new global::Moonshot.JsonConverters.KimiK32FlashMessagesRequestVariant2ModelJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestOutputConfigEffort?))
+                if (typeToConvert == typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2Model?))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestOutputConfigEffortNullableJsonConverter();
+                    return new global::Moonshot.JsonConverters.KimiK32FlashMessagesRequestVariant2ModelNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestOutputConfigFormatType))
+                if (typeToConvert == typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2OutputConfigEffort))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestOutputConfigFormatTypeJsonConverter();
+                    return new global::Moonshot.JsonConverters.KimiK32FlashMessagesRequestVariant2OutputConfigEffortJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Moonshot.MessagesRequestOutputConfigFormatType?))
+                if (typeToConvert == typeof(global::Moonshot.KimiK32FlashMessagesRequestVariant2OutputConfigEffort?))
                 {
-                    return new global::Moonshot.JsonConverters.MessagesRequestOutputConfigFormatTypeNullableJsonConverter();
+                    return new global::Moonshot.JsonConverters.KimiK32FlashMessagesRequestVariant2OutputConfigEffortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2Model))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK31ProMessagesRequestVariant2ModelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2Model?))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK31ProMessagesRequestVariant2ModelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2OutputConfigEffort))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK31ProMessagesRequestVariant2OutputConfigEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK31ProMessagesRequestVariant2OutputConfigEffort?))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK31ProMessagesRequestVariant2OutputConfigEffortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK3MessagesRequestVariant2Model))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK3MessagesRequestVariant2ModelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK3MessagesRequestVariant2Model?))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK3MessagesRequestVariant2ModelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK3MessagesRequestVariant2OutputConfigEffort))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK3MessagesRequestVariant2OutputConfigEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.KimiK3MessagesRequestVariant2OutputConfigEffort?))
+                {
+                    return new global::Moonshot.JsonConverters.KimiK3MessagesRequestVariant2OutputConfigEffortNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Moonshot.MessagesResponseType))
@@ -788,6 +876,16 @@ namespace Moonshot
                 if (typeToConvert == typeof(global::Moonshot.MessagesErrorResponseType?))
                 {
                     return new global::Moonshot.JsonConverters.MessagesErrorResponseTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.CreateAnthropicV1MessagesRequestDiscriminatorModel))
+                {
+                    return new global::Moonshot.JsonConverters.CreateAnthropicV1MessagesRequestDiscriminatorModelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Moonshot.CreateAnthropicV1MessagesRequestDiscriminatorModel?))
+                {
+                    return new global::Moonshot.JsonConverters.CreateAnthropicV1MessagesRequestDiscriminatorModelNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
